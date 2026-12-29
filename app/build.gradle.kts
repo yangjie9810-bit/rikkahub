@@ -23,11 +23,11 @@ android {
     }
 
     defaultConfig {
-        applicationId = "me.rerere.rikkahub"
+        applicationId = "cd.cc.greengup"
         minSdk = 26
         targetSdk = 37
-        versionCode = 202
-        versionName = "3.4.0"
+        versionCode = 203
+        versionName = "3.4.0-greengup1"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
